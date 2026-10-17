@@ -1,1 +1,1 @@
-# vi_lunar_calendar_releases
+# lssoft-releases
